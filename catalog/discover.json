@@ -1,6 +1,6 @@
 {
-  "version": 146,
-  "generated_at": "2026-12-03T14:06:26Z",
+  "version": 147,
+  "generated_at": "2026-12-04T11:59:52Z",
   "items": [
     {
       "id": "demo-egypt",
@@ -1085,6 +1085,46 @@
       }
     },
     {
+      "id": "dpla-debdcee545467e7606433eb69c839a46",
+      "title": [
+        "Photograph"
+      ],
+      "type": "image",
+      "source": "Digital Public Library of America",
+      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-B15CA41ADEC02-000001",
+      "original": "http://n2t.net/ark:/65665/kq44802b039-b902-4918-8b99-fb4c5d4ff90c",
+      "description": [
+        "Research in Progress"
+      ],
+      "author": {
+        "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+        "exactMatch": [
+          "http://www.wikidata.org/entity/Q1129820"
+        ],
+        "name": "Cooper Hewitt, Smithsonian Design Museum"
+      },
+      "tags": [
+        "DPLA",
+        "patrimônio",
+        "fotografia"
+      ],
+      "metadata": {
+        "source_key": "dpla",
+        "dpla_id": "debdcee545467e7606433eb69c839a46",
+        "data_provider": {
+          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+          "exactMatch": [
+            "http://www.wikidata.org/entity/Q1129820"
+          ],
+          "name": "Cooper Hewitt, Smithsonian Design Museum"
+        },
+        "provider": "Smithsonian Institution",
+        "rights": [
+          "Gift of Allyn Cox"
+        ]
+      }
+    },
+    {
       "id": "dpla-dad1897e07fb59870151930845552368",
       "title": [
         "Photograph"
@@ -1276,6 +1316,47 @@
         "provider": "Smithsonian Institution",
         "rights": [
           "Gift of Winchester Fitch"
+        ]
+      }
+    },
+    {
+      "id": "dpla-c6e90778c1db36c7a14930032cff3447",
+      "title": [
+        "Photograph"
+      ],
+      "type": "image",
+      "source": "Digital Public Library of America",
+      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-3B986D2BF2CB2-000001",
+      "original": "http://n2t.net/ark:/65665/kq4e80d5635-045d-4d4a-a0b9-21b470037d6f",
+      "description": [
+        "Research in Progress",
+        "Horizontal rectangle. Dumblane, Cathedral, Scotland, view of the interior."
+      ],
+      "author": {
+        "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+        "exactMatch": [
+          "http://www.wikidata.org/entity/Q1129820"
+        ],
+        "name": "Cooper Hewitt, Smithsonian Design Museum"
+      },
+      "tags": [
+        "DPLA",
+        "patrimônio",
+        "fotografia"
+      ],
+      "metadata": {
+        "source_key": "dpla",
+        "dpla_id": "c6e90778c1db36c7a14930032cff3447",
+        "data_provider": {
+          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+          "exactMatch": [
+            "http://www.wikidata.org/entity/Q1129820"
+          ],
+          "name": "Cooper Hewitt, Smithsonian Design Museum"
+        },
+        "provider": "Smithsonian Institution",
+        "rights": [
+          "Gift of Mrs. Dexter J. Purinton"
         ]
       }
     },
@@ -1506,82 +1587,6 @@
         },
         "provider": "Smithsonian Institution",
         "rights": "http://rightsstatements.org/vocab/CNE/1.0/"
-      }
-    },
-    {
-      "id": "dpla-8c48f4117b1f1e25fd4e1f1468ad7128",
-      "title": [
-        "Photograph"
-      ],
-      "type": "image",
-      "source": "Digital Public Library of America",
-      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-77649299DA172-000001",
-      "original": "http://n2t.net/ark:/65665/kq4826cbf48-7b00-497d-b0b1-3054e2901454",
-      "description": [
-        "Research in Progress",
-        "Vertical rectangle. View of an exhibition gallery showing the plaster head of ''Freedom'' intended for the McKinley Monument to be erected in Golden Gate Park, San Francisco. The head is seen from the left front, the shoulders draped; three other plaster groups flank it.See possible sketch (1957-122-8)"
-      ],
-      "author": "Robert Ingersoll Aitken, American, 1878–1949",
-      "tags": [
-        "DPLA",
-        "patrimônio",
-        "fotografia",
-        "Aitken, Robert Ingersoll"
-      ],
-      "metadata": {
-        "source_key": "dpla",
-        "dpla_id": "8c48f4117b1f1e25fd4e1f1468ad7128",
-        "data_provider": {
-          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
-          "exactMatch": [
-            "http://www.wikidata.org/entity/Q1129820"
-          ],
-          "name": "Cooper Hewitt, Smithsonian Design Museum"
-        },
-        "provider": "Smithsonian Institution",
-        "rights": [
-          "Gift of Mrs. Robert I. Aitken"
-        ]
-      }
-    },
-    {
-      "id": "dpla-8baba62d341309919fe792589af5e28b",
-      "title": [
-        "Photograph"
-      ],
-      "type": "image",
-      "source": "Digital Public Library of America",
-      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-81F68F73C0422-000001",
-      "original": "http://n2t.net/ark:/65665/kq4052618c5-69a1-4234-9c30-fdd9102d0d06",
-      "description": [
-        "Research in Progress"
-      ],
-      "author": {
-        "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
-        "exactMatch": [
-          "http://www.wikidata.org/entity/Q1129820"
-        ],
-        "name": "Cooper Hewitt, Smithsonian Design Museum"
-      },
-      "tags": [
-        "DPLA",
-        "patrimônio",
-        "fotografia"
-      ],
-      "metadata": {
-        "source_key": "dpla",
-        "dpla_id": "8baba62d341309919fe792589af5e28b",
-        "data_provider": {
-          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
-          "exactMatch": [
-            "http://www.wikidata.org/entity/Q1129820"
-          ],
-          "name": "Cooper Hewitt, Smithsonian Design Museum"
-        },
-        "provider": "Smithsonian Institution",
-        "rights": [
-          "Gift of Allyn Cox"
-        ]
       }
     },
     {
