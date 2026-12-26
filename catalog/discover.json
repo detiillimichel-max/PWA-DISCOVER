@@ -1,6 +1,6 @@
 {
-  "version": 183,
-  "generated_at": "2026-12-26T03:47:27Z",
+  "version": 184,
+  "generated_at": "2026-12-26T17:06:37Z",
   "items": [
     {
       "id": "demo-egypt",
@@ -1770,6 +1770,6 @@
       "wikimedia"
     ],
     "requests_this_run": 4,
-    "daily_requests": 4
+    "daily_requests": 8
   }
 }
