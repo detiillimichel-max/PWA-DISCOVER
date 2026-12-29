@@ -1,6 +1,6 @@
 {
-  "version": 189,
-  "generated_at": "2026-12-29T05:15:46Z",
+  "version": 190,
+  "generated_at": "2026-12-29T19:22:48Z",
   "items": [
     {
       "id": "demo-egypt",
@@ -1160,6 +1160,46 @@
       }
     },
     {
+      "id": "dpla-d3f4834c3b5cd719e13eed40ba9135b8",
+      "title": [
+        "Photograph"
+      ],
+      "type": "image",
+      "source": "Digital Public Library of America",
+      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-DBB55CB2AFFE2-000001",
+      "original": "http://n2t.net/ark:/65665/kq49b446254-dddd-4ccc-bfb7-fc66ecabe1a4",
+      "description": [
+        "Research in Progress"
+      ],
+      "author": {
+        "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+        "exactMatch": [
+          "http://www.wikidata.org/entity/Q1129820"
+        ],
+        "name": "Cooper Hewitt, Smithsonian Design Museum"
+      },
+      "tags": [
+        "DPLA",
+        "patrimônio",
+        "fotografia"
+      ],
+      "metadata": {
+        "source_key": "dpla",
+        "dpla_id": "d3f4834c3b5cd719e13eed40ba9135b8",
+        "data_provider": {
+          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+          "exactMatch": [
+            "http://www.wikidata.org/entity/Q1129820"
+          ],
+          "name": "Cooper Hewitt, Smithsonian Design Museum"
+        },
+        "provider": "Smithsonian Institution",
+        "rights": [
+          "Gift of Mrs. Arnold W. Brunner"
+        ]
+      }
+    },
+    {
       "id": "dpla-d3b22d20e1c47ad074f24e086ed449a1",
       "title": [
         "Photograph"
@@ -1476,6 +1516,46 @@
       }
     },
     {
+      "id": "dpla-b88c9ae8e7c1bd5c31261383c03608dc",
+      "title": [
+        "Photograph"
+      ],
+      "type": "image",
+      "source": "Digital Public Library of America",
+      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-82987B75593D2-000001",
+      "original": "http://n2t.net/ark:/65665/kq4c2702670-dea4-4ee4-9a0f-921567dfd168",
+      "description": [
+        "Research in Progress"
+      ],
+      "author": {
+        "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+        "exactMatch": [
+          "http://www.wikidata.org/entity/Q1129820"
+        ],
+        "name": "Cooper Hewitt, Smithsonian Design Museum"
+      },
+      "tags": [
+        "DPLA",
+        "patrimônio",
+        "fotografia"
+      ],
+      "metadata": {
+        "source_key": "dpla",
+        "dpla_id": "b88c9ae8e7c1bd5c31261383c03608dc",
+        "data_provider": {
+          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
+          "exactMatch": [
+            "http://www.wikidata.org/entity/Q1129820"
+          ],
+          "name": "Cooper Hewitt, Smithsonian Design Museum"
+        },
+        "provider": "Smithsonian Institution",
+        "rights": [
+          "Gift of Mrs. Jorge R. André"
+        ]
+      }
+    },
+    {
       "id": "dpla-b1ed7109c547b1aa8cb5740249bc7022",
       "title": [
         "Photograph"
@@ -1508,86 +1588,6 @@
         "provider": "Smithsonian Institution",
         "rights": [
           "Gift of Mrs. Robert I. Aitken"
-        ]
-      }
-    },
-    {
-      "id": "dpla-b04751126d34dba3dac38d9ab41ec21c",
-      "title": [
-        "Photograph"
-      ],
-      "type": "image",
-      "source": "Digital Public Library of America",
-      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-94841BB4139E2-000001",
-      "original": "http://n2t.net/ark:/65665/kq47e16d86a-d34e-4fc2-9438-fb6536b4fe5d",
-      "description": [
-        "Research in Progress"
-      ],
-      "author": {
-        "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
-        "exactMatch": [
-          "http://www.wikidata.org/entity/Q1129820"
-        ],
-        "name": "Cooper Hewitt, Smithsonian Design Museum"
-      },
-      "tags": [
-        "DPLA",
-        "patrimônio",
-        "fotografia"
-      ],
-      "metadata": {
-        "source_key": "dpla",
-        "dpla_id": "b04751126d34dba3dac38d9ab41ec21c",
-        "data_provider": {
-          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
-          "exactMatch": [
-            "http://www.wikidata.org/entity/Q1129820"
-          ],
-          "name": "Cooper Hewitt, Smithsonian Design Museum"
-        },
-        "provider": "Smithsonian Institution",
-        "rights": [
-          "Gift of Newton P. Bevin"
-        ]
-      }
-    },
-    {
-      "id": "dpla-9a30bfffff957d1cded0e3ccf795181c",
-      "title": [
-        "Photograph"
-      ],
-      "type": "image",
-      "source": "Digital Public Library of America",
-      "image": "https://ids.si.edu/ids/deliveryService?id=CHSDM-D3F838A34E572-000001",
-      "original": "http://n2t.net/ark:/65665/kq441588453-951b-4f1f-9a80-52a6ff0c6b36",
-      "description": [
-        "Research in Progress"
-      ],
-      "author": {
-        "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
-        "exactMatch": [
-          "http://www.wikidata.org/entity/Q1129820"
-        ],
-        "name": "Cooper Hewitt, Smithsonian Design Museum"
-      },
-      "tags": [
-        "DPLA",
-        "patrimônio",
-        "fotografia"
-      ],
-      "metadata": {
-        "source_key": "dpla",
-        "dpla_id": "9a30bfffff957d1cded0e3ccf795181c",
-        "data_provider": {
-          "@id": "http://dp.la/api/contributor/cooper-hewitt-smithsonian-design-museum",
-          "exactMatch": [
-            "http://www.wikidata.org/entity/Q1129820"
-          ],
-          "name": "Cooper Hewitt, Smithsonian Design Museum"
-        },
-        "provider": "Smithsonian Institution",
-        "rights": [
-          "Gift of Mrs. Jorge R. André"
         ]
       }
     },
@@ -1770,6 +1770,6 @@
       "wikimedia"
     ],
     "requests_this_run": 4,
-    "daily_requests": 4
+    "daily_requests": 8
   }
 }
